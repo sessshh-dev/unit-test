@@ -1,0 +1,5 @@
+if(EXISTS "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests[1]_tests.cmake")
+  include("/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()

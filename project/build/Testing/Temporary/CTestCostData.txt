@@ -1,0 +1,12 @@
+tests_NOT_BUILT 0 0
+ExtArrayTest.EmptyArrayMean 1 0.00561704
+ExtArrayTest.EmptyArrayMedian 1 0.00425583
+ExtArrayTest.EmptyArrayMode 1 0.00386004
+ExtArrayTest.MeanRangeValid 1 0.00393158
+ExtArrayTest.MeanRangeInvalidOrder 1 0.003798
+ExtArrayTest.MeanRangeOutOfBounds 1 0.00345596
+ExtArrayTest.CheckSumWrongType 1 0.00332121
+ExtArrayTest.CheckSumInvalidContent 1 0.00326612
+ExtArrayTest.CheckSumIntCorrect 1 0.00313221
+ExtArrayTest.CheckSumBoolCorrect 1 0.00317733
+---

@@ -1,0 +1,273 @@
+Start testing: Mar 29 22:23 +07
+----------------------------------------------------------
+1/10 Testing: ExtArrayTest.EmptyArrayMean
+1/10 Test: ExtArrayTest.EmptyArrayMean
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.EmptyArrayMean" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.EmptyArrayMean" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.EmptyArrayMean
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.EmptyArrayMean
+[       OK ] ExtArrayTest.EmptyArrayMean (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.EmptyArrayMean" end time: Mar 29 22:23 +07
+"ExtArrayTest.EmptyArrayMean" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/10 Testing: ExtArrayTest.EmptyArrayMedian
+2/10 Test: ExtArrayTest.EmptyArrayMedian
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.EmptyArrayMedian" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.EmptyArrayMedian" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.EmptyArrayMedian
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.EmptyArrayMedian
+[       OK ] ExtArrayTest.EmptyArrayMedian (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.EmptyArrayMedian" end time: Mar 29 22:23 +07
+"ExtArrayTest.EmptyArrayMedian" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/10 Testing: ExtArrayTest.EmptyArrayMode
+3/10 Test: ExtArrayTest.EmptyArrayMode
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.EmptyArrayMode" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.EmptyArrayMode" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.EmptyArrayMode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.EmptyArrayMode
+[       OK ] ExtArrayTest.EmptyArrayMode (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.EmptyArrayMode" end time: Mar 29 22:23 +07
+"ExtArrayTest.EmptyArrayMode" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: ExtArrayTest.MeanRangeValid
+4/10 Test: ExtArrayTest.MeanRangeValid
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.MeanRangeValid" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.MeanRangeValid" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.MeanRangeValid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.MeanRangeValid
+[       OK ] ExtArrayTest.MeanRangeValid (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.MeanRangeValid" end time: Mar 29 22:23 +07
+"ExtArrayTest.MeanRangeValid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: ExtArrayTest.MeanRangeInvalidOrder
+5/10 Test: ExtArrayTest.MeanRangeInvalidOrder
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.MeanRangeInvalidOrder" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.MeanRangeInvalidOrder" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.MeanRangeInvalidOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.MeanRangeInvalidOrder
+[       OK ] ExtArrayTest.MeanRangeInvalidOrder (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.MeanRangeInvalidOrder" end time: Mar 29 22:23 +07
+"ExtArrayTest.MeanRangeInvalidOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: ExtArrayTest.MeanRangeOutOfBounds
+6/10 Test: ExtArrayTest.MeanRangeOutOfBounds
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.MeanRangeOutOfBounds" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.MeanRangeOutOfBounds" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.MeanRangeOutOfBounds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.MeanRangeOutOfBounds
+[       OK ] ExtArrayTest.MeanRangeOutOfBounds (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.MeanRangeOutOfBounds" end time: Mar 29 22:23 +07
+"ExtArrayTest.MeanRangeOutOfBounds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: ExtArrayTest.CheckSumWrongType
+7/10 Test: ExtArrayTest.CheckSumWrongType
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.CheckSumWrongType" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.CheckSumWrongType" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.CheckSumWrongType
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.CheckSumWrongType
+[       OK ] ExtArrayTest.CheckSumWrongType (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.CheckSumWrongType" end time: Mar 29 22:23 +07
+"ExtArrayTest.CheckSumWrongType" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/10 Testing: ExtArrayTest.CheckSumInvalidContent
+8/10 Test: ExtArrayTest.CheckSumInvalidContent
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.CheckSumInvalidContent" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.CheckSumInvalidContent" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.CheckSumInvalidContent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.CheckSumInvalidContent
+[       OK ] ExtArrayTest.CheckSumInvalidContent (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.CheckSumInvalidContent" end time: Mar 29 22:23 +07
+"ExtArrayTest.CheckSumInvalidContent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/10 Testing: ExtArrayTest.CheckSumIntCorrect
+9/10 Test: ExtArrayTest.CheckSumIntCorrect
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.CheckSumIntCorrect" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.CheckSumIntCorrect" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.CheckSumIntCorrect
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.CheckSumIntCorrect
+[       OK ] ExtArrayTest.CheckSumIntCorrect (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.CheckSumIntCorrect" end time: Mar 29 22:23 +07
+"ExtArrayTest.CheckSumIntCorrect" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/10 Testing: ExtArrayTest.CheckSumBoolCorrect
+10/10 Test: ExtArrayTest.CheckSumBoolCorrect
+Command: "/Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/tests" "--gtest_filter=ExtArrayTest.CheckSumBoolCorrect" "--gtest_also_run_disabled_tests"
+Directory: /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build
+"ExtArrayTest.CheckSumBoolCorrect" start time: Mar 29 22:23 +07
+Output:
+----------------------------------------------------------
+Running main() from /Users/daragolikova/Desktop/Базовое программирование на с++/Тестирование и  Unit-тесты/project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ExtArrayTest.CheckSumBoolCorrect
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ExtArrayTest
+[ RUN      ] ExtArrayTest.CheckSumBoolCorrect
+[       OK ] ExtArrayTest.CheckSumBoolCorrect (0 ms)
+[----------] 1 test from ExtArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ExtArrayTest.CheckSumBoolCorrect" end time: Mar 29 22:23 +07
+"ExtArrayTest.CheckSumBoolCorrect" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Mar 29 22:23 +07
